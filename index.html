@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio personal de Agustina Gimena Quiñones — Emprendedora, Creadora de Contenido y apasionada por la Inteligencia Artificial. Puerto Iguazú, Misiones, Argentina." />
+  <meta name="keywords" content="Agustina Quiñones, portafolio, emprendedora, IA, marketing digital, Puerto Iguazú" />
+  <meta property="og:title" content="Agustina Gimena Quiñones — Becoming Agustina" />
+  <meta property="og:description" content="Una experiencia digital de evolución personal y profesional." />
+  <title>Agustina Gimena Quiñones — Becoming Agustina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Jost:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Extra hero photo placeholder if no image */
+    .hero-photo-placeholder {
+      width: 100%;
+      border-radius: 32px;
+      aspect-ratio: 3/4;
+      background: linear-gradient(135deg, #F8D7E6, #F5E6D3, #EDB8CE);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 5rem;
+      color: #D4B483;
+      font-style: italic;
+    }
+    .nav-links a.active { color: var(--text); }
+    .nav-links a.active::after { left: 12px; right: 12px; }
+    /* Project card transition */
+    .project-card { transition: opacity 0.3s ease, transform 0.3s ease, box-shadow 0.4s cubic-bezier(0.23,1,0.32,1), background 0.3s; }
+  </style>
+</head>
+<body>
+
+<!-- ░░░ BACKGROUND ░░░ -->
+<div class="hero-bg" aria-hidden="true"></div>
+
+<!-- ░░░ CURSOR OVERLAY ░░░ -->
+<div id="overlay" class="overlay" role="presentation"></div>
+
+<!-- ═══════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════ -->
+<header>
+  <nav id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="container nav-inner">
+
+      <!-- Logo -->
+      <a href="#inicio" class="nav-logo" aria-label="Inicio">
+        <span>AQ</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#historia">Mi Historia</a></li>
+        <li><a href="#evolucion">Mi Evolución</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#educacion">Educación</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#laboratorio">Laboratorio</a></li>
+        <li><a href="#objetivos">Objetivos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <!-- CTA + Hamburger -->
+      <a href="#contacto" class="btn btn-primary nav-cta">Trabajemos Juntos</a>
+      <button id="hamburger" class="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <nav id="mobileNav" class="mobile-nav" aria-label="Menú móvil">
+    <a href="#inicio">Inicio</a>
+    <a href="#historia">Mi Historia</a>
+    <a href="#evolucion">Mi Evolución</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#educacion">Educación</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#laboratorio">Laboratorio de Ideas</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#contacto" class="btn btn-primary">Trabajemos Juntos</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section id="inicio" aria-label="Presentación">
+  <div id="hero">
+
+    <!-- Content -->
+    <div class="hero-content">
+      <p class="hero-greeting">✦ Bienvenida a mi universo ✦</p>
+      <h1 class="hero-name">
+        Agustina<br>
+        <strong>Gimena Quiñones</strong>
+      </h1>
+      <p class="hero-role"><span id="heroType"></span><span style="color:var(--gold);animation:pulse-ring 1.2s infinite;">|</span></p>
+      <p class="hero-desc">
+        Me apasiona crear proyectos que combinen creatividad, tecnología y estrategia.
+        Busco crecer profesionalmente mientras construyo marcas, experiencias digitales
+        y oportunidades que generen impacto.
+      </p>
+      <div class="hero-actions">
+        <a href="#historia" class="btn btn-primary">✦ Explorar Mi Universo</a>
+        <a href="#proyectos" class="btn btn-outline">Ver Proyectos</a>
+        <a href="#contacto" class="btn btn-ghost">Contactarme</a>
+      </div>
+    </div>
+
+    <!-- Photo -->
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-frame">
+        <img
+          src="assets/agustina.jpg"
+          alt="Agustina Gimena Quiñones — Fotografía profesional"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="hero-photo-placeholder" style="display:none;">AQ</div>
+
+        <!-- Floating badge -->
+        <div class="hero-badge" aria-hidden="true">
+          <span>🌸 Puerto Iguazú</span>
+          Misiones, Argentina
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <a href="#historia" class="hero-scroll" aria-label="Desplazar hacia abajo">scroll</a>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     MI HISTORIA
+════════════════════════════════════════════ -->
+<section id="historia" aria-label="Mi Historia">
+  <div class="container">
+    <div class="historia-grid">
+
+      <!-- Photo side -->
+      <div class="historia-photo reveal">
+        <div class="historia-photo-deco" aria-hidden="true"></div>
+        <div class="historia-photo-deco2" aria-hidden="true"></div>
+        <img
+          src="assets/agustina.jpg"
+          alt="Agustina en modo reflexivo"
+          onerror="this.style.background='linear-gradient(135deg,#F8D7E6,#F5E6D3)'; this.style.borderRadius='32px'; this.style.aspectRatio='4/5'; this.style.minHeight='360px'; this.removeAttribute('onerror');"
+        />
+      </div>
+
+      <!-- Text side -->
+      <div class="historia-content">
+        <div class="section-tag reveal">Mi Historia</div>
+        <h2 class="section-title reveal">Una mente que nunca <em>deja de crear</em></h2>
+
+        <p class="historia-intro reveal reveal-delay-1">
+          "Siempre supe que quería construir algo que fuera completamente mío."
+        </p>
+
+        <p class="historia-text reveal reveal-delay-2">
+          Desde pequeña, la tecnología despertó en mí una curiosidad imparable. Mientras otros
+          veían herramientas, yo veía posibilidades infinitas. Esa misma energía me llevó a
+          explorar el mundo de los negocios, la moda, las redes sociales y, más recientemente,
+          la inteligencia artificial — una disciplina que siento como el futuro que quiero habitar.
+        </p>
+
+        <p class="historia-text reveal reveal-delay-3">
+          Mi camino no ha sido lineal. He pasado por el turismo, los emprendimientos comerciales,
+          la creación de contenido digital y el estudio de redes. Cada etapa me ha dado herramientas,
+          perspectivas y, sobre todo, la certeza de que el aprendizaje continuo es mi mayor fortaleza.
+        </p>
+
+        <div class="historia-pillars reveal reveal-delay-4">
+          <div class="pillar">
+            <span class="pillar-icon">💻</span>
+            <div>
+              <div class="pillar-label">Tecnología</div>
+              <div class="pillar-sub">Redes, IA y sistemas</div>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🤖</span>
+            <div>
+              <div class="pillar-label">Inteligencia Artificial</div>
+              <div class="pillar-sub">El futuro que construyo</div>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">💼</span>
+            <div>
+              <div class="pillar-label">Negocios</div>
+              <div class="pillar-sub">Emprendimiento real</div>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">👗</span>
+            <div>
+              <div class="pillar-label">Moda</div>
+              <div class="pillar-sub">Identidad y estilo</div>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">📱</span>
+            <div>
+              <div class="pillar-label">Contenido Digital</div>
+              <div class="pillar-sub">Narrativa visual</div>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🌱</span>
+            <div>
+              <div class="pillar-label">Crecimiento Personal</div>
+              <div class="pillar-sub">Evolución constante</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     MI EVOLUCIÓN — TIMELINE
+════════════════════════════════════════════ -->
+<section id="evolucion" aria-label="Mi Evolución">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Mi Evolución</div>
+      <h2 class="section-title reveal">El camino que me <em>trajo aquí</em></h2>
+      <p class="section-subtitle reveal" style="margin:12px auto 0;">Haz clic en cada etapa para explorar mi historia completa.</p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-card">
+          <div class="timeline-era">Etapa 01</div>
+          <div class="timeline-title">✨ Primeros Emprendimientos</div>
+          <div class="timeline-arrow">▾</div>
+          <div class="timeline-body">
+            Mi historia emprendedora comenzó con proyectos pequeños pero llenos de
+            entusiasmo. Aprendí los fundamentos de la venta, la atención al cliente y la
+            administración básica de manera autodidacta. Cada error fue una lección y
+            cada venta, una celebración. Fue ahí donde descubrí que crear era mi vocación.
+          </div>
+        </div>
+        <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+        <div class="timeline-empty"></div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-empty"></div>
+        <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+        <div class="timeline-card">
+          <div class="timeline-era">Etapa 02</div>
+          <div class="timeline-title">✈️ Turismo</div>
+          <div class="timeline-arrow">▾</div>
+          <div class="timeline-body">
+            El sector turístico me enseñó a trabajar con personas de todo el mundo, a
+            gestionar expectativas y a encontrar soluciones creativas bajo presión. Puerto
+            Iguazú, con su maravilla natural, fue el escenario perfecto para aprender que
+            una experiencia memorable se construye en los detalles.
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-card">
+          <div class="timeline-era">Etapa 03</div>
+          <div class="timeline-title">📣 Marketing Digital</div>
+          <div class="timeline-arrow">▾</div>
+          <div class="timeline-body">
+            Descubrir el marketing digital fue una revelación. Entendí que con las
+            herramientas correctas, una idea podía llegar a millones de personas. Me
+            sumergí en el estudio de estrategias de contenido, campañas y análisis de
+            audiencias, transformando mi visión creativa en resultados tangibles.
+          </div>
+        </div>
+        <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+        <div class="timeline-empty"></div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-empty"></div>
+        <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+        <div class="timeline-card">
+          <div class="timeline-era">Etapa 04</div>
+          <div class="timeline-title">📲 Redes Sociales</div>
+          <div class="timeline-arrow">▾</div>
+          <div class="timeline-body">
+            Las redes sociales se convirtieron en mi lienzo. Aprendí a crear contenido que
+            conecta emocionalmente, a construir comunidades y a entender los algoritmos.
+            Desarrollé proyectos de branding personal y para marcas, encontrando en cada
+            publicación la oportunidad de contar una historia.
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-card">
+          <div class="timeline-era">Etapa 05</div>
+          <div class="timeline-title">🌐 Redes y Servidores</div>
+          <div class="timeline-arrow">▾</div>
+          <div class="timeline-body">
+            La informática siempre me atrajo. Me adentré en el mundo técnico de las redes,
+            servidores y sistemas, completando formación específica que me dio una visión
+            integral de la tecnología. Entender la infraestructura digital me permitió
+            pensar en soluciones más completas y robustas.
+          </div>
+        </div>
+        <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+        <div class="timeline-empty"></div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-empty"></div>
+        <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+        <div class="timeline-card">
+          <div class="timeline-era">Etapa 06</div>
+          <div class="timeline-title">🤖 Inteligencia Artificial</div>
+          <div class="timeline-arrow">▾</div>
+          <div class="timeline-body">
+            La IA llegó a mi vida como una confirmación: el futuro que imaginaba estaba
+            llegando. Me especialicé en herramientas de IA aplicadas a negocios, creatividad
+            y automatización. Hoy la utilizo como aliada estratégica en todos mis proyectos,
+            desde contenido hasta análisis de datos.
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-card">
+          <div class="timeline-era">Etapa 07</div>
+          <div class="timeline-title">👑 Marca Personal</div>
+          <div class="timeline-arrow">▾</div>
+          <div class="timeline-body">
+            Consolidar mi marca personal fue el paso natural después de tanto aprendizaje.
+            Aprendí que una marca personal auténtica no se construye, se descubre. Comencé
+            a mostrar mi visión, mis proyectos y mi historia de manera coherente, creando
+            una identidad digital que me representa al 100%.
+          </div>
+        </div>
+        <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+        <div class="timeline-empty"></div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-empty"></div>
+        <div class="timeline-dot-wrap"><div class="timeline-dot"></div></div>
+        <div class="timeline-card">
+          <div class="timeline-era">Etapa 08</div>
+          <div class="timeline-title">🚀 Futuro</div>
+          <div class="timeline-arrow">▾</div>
+          <div class="timeline-body">
+            El futuro es la etapa más emocionante. Tengo proyectos tecnológicos en mente,
+            negocios digitales que quiero construir y una visión clara de quién quiero ser.
+            Cada día es una nueva oportunidad para crecer, aprender y crear algo que
+            trascienda. Este portafolio es solo el comienzo.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EXPERIENCIA
+════════════════════════════════════════════ -->
+<section id="experiencia" aria-label="Experiencia">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Experiencia</div>
+      <h2 class="section-title reveal">Lo que <em>he construido</em></h2>
+      <p class="section-subtitle reveal" style="margin:12px auto 0;">Cada experiencia sumó una capa a quien soy hoy.</p>
+    </div>
+
+    <div class="exp-grid">
+
+      <div class="exp-card reveal">
+        <div class="exp-icon">✈️</div>
+        <h3 class="exp-title">Emprendimiento Turístico</h3>
+        <div class="exp-skills">
+          <div class="exp-skill">Atención al cliente de alta calidad</div>
+          <div class="exp-skill">Gestión de consultas y reservas</div>
+          <div class="exp-skill">Organización de experiencias</div>
+          <div class="exp-skill">Comunicación multicultural</div>
+          <div class="exp-skill">Resolución de situaciones complejas</div>
+        </div>
+      </div>
+
+      <div class="exp-card reveal reveal-delay-1">
+        <div class="exp-icon">🛍️</div>
+        <h3 class="exp-title">Emprendimientos Comerciales</h3>
+        <div class="exp-skills">
+          <div class="exp-skill">Estrategias de ventas directas</div>
+          <div class="exp-skill">Marketing de productos</div>
+          <div class="exp-skill">Administración de inventario</div>
+          <div class="exp-skill">Gestión de proveedores</div>
+          <div class="exp-skill">Construcción de marca propia</div>
+        </div>
+      </div>
+
+      <div class="exp-card reveal reveal-delay-2">
+        <div class="exp-icon">🎨</div>
+        <h3 class="exp-title">Creación de Contenido</h3>
+        <div class="exp-skills">
+          <div class="exp-skill">Branding y diseño de identidad</div>
+          <div class="exp-skill">Gestión de redes sociales</div>
+          <div class="exp-skill">Diseño visual y estético</div>
+          <div class="exp-skill">Producción de contenido multimedia</div>
+          <div class="exp-skill">Estrategia de comunicación digital</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EDUCACIÓN
+════════════════════════════════════════════ -->
+<section id="educacion" aria-label="Educación">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Educación</div>
+      <h2 class="section-title reveal">Formación en <em>constante expansión</em></h2>
+    </div>
+
+    <div class="edu-grid">
+
+      <div class="edu-card reveal">
+        <div class="edu-icon">💻</div>
+        <h3 class="edu-title">Informática</h3>
+        <p class="edu-desc">Fundamentos de sistemas informáticos, hardware, software y lógica computacional.</p>
+        <span class="edu-badge">Base Técnica</span>
+      </div>
+
+      <div class="edu-card reveal reveal-delay-1">
+        <div class="edu-icon">🌐</div>
+        <h3 class="edu-title">Redes y Servidores</h3>
+        <p class="edu-desc">Configuración de redes, protocolos, infraestructura y administración de servidores.</p>
+        <span class="edu-badge">Formación Técnica</span>
+      </div>
+
+      <div class="edu-card reveal reveal-delay-2">
+        <div class="edu-icon">🤖</div>
+        <h3 class="edu-title">Inteligencia Artificial</h3>
+        <p class="edu-desc">Herramientas de IA aplicadas, automatización, prompting y aplicaciones de negocio.</p>
+        <span class="edu-badge">Especialización</span>
+      </div>
+
+      <div class="edu-card reveal reveal-delay-3">
+        <div class="edu-icon">📣</div>
+        <h3 class="edu-title">Marketing Digital</h3>
+        <p class="edu-desc">Estrategias de contenido, SEO, redes sociales, campañas y análisis de métricas.</p>
+        <span class="edu-badge">Digital</span>
+      </div>
+
+      <div class="edu-card reveal reveal-delay-4">
+        <div class="edu-icon">📚</div>
+        <h3 class="edu-title">Aprendizaje Continuo</h3>
+        <p class="edu-desc">Cursos online, lecturas especializadas y proyectos autodidactas en constante actualización.</p>
+        <span class="edu-badge">Autodidacta</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     HABILIDADES
+════════════════════════════════════════════ -->
+<section id="habilidades" aria-label="Habilidades">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Habilidades</div>
+      <h2 class="section-title reveal">Mi <em>kit de superpoderes</em></h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <span class="skill-name">🤖 Inteligencia Artificial</span>
+          <span class="skill-pct">88%</span>
+        </div>
+        <p class="skill-desc">Uso estratégico de IA para negocios, creatividad y automatización de procesos.</p>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="88"></div></div>
+      </div>
+
+      <div class="skill-item reveal reveal-delay-1">
+        <div class="skill-header">
+          <span class="skill-name">📣 Marketing Digital</span>
+          <span class="skill-pct">82%</span>
+        </div>
+        <p class="skill-desc">Estrategia de contenidos, campañas, branding y gestión de comunidades digitales.</p>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="82"></div></div>
+      </div>
+
+      <div class="skill-item reveal reveal-delay-2">
+        <div class="skill-header">
+          <span class="skill-name">🗣️ Comunicación</span>
+          <span class="skill-pct">92%</span>
+        </div>
+        <p class="skill-desc">Comunicación asertiva, presentación de ideas y construcción de relaciones sólidas.</p>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="92"></div></div>
+      </div>
+
+      <div class="skill-item reveal reveal-delay-3">
+        <div class="skill-header">
+          <span class="skill-name">🎨 Creatividad</span>
+          <span class="skill-pct">95%</span>
+        </div>
+        <p class="skill-desc">Pensamiento creativo aplicado a diseño, narrativa visual y resolución de problemas.</p>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="95"></div></div>
+      </div>
+
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <span class="skill-name">💼 Emprendimiento</span>
+          <span class="skill-pct">87%</span>
+        </div>
+        <p class="skill-desc">Visión de negocio, ejecución de proyectos y mentalidad de crecimiento continuo.</p>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="87"></div></div>
+      </div>
+
+      <div class="skill-item reveal reveal-delay-1">
+        <div class="skill-header">
+          <span class="skill-name">💛 Atención al Cliente</span>
+          <span class="skill-pct">90%</span>
+        </div>
+        <p class="skill-desc">Experiencia en atención personalizada y gestión de consultas en entornos exigentes.</p>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="90"></div></div>
+      </div>
+
+      <div class="skill-item reveal reveal-delay-2">
+        <div class="skill-header">
+          <span class="skill-name">📱 Redes Sociales</span>
+          <span class="skill-pct">85%</span>
+        </div>
+        <p class="skill-desc">Gestión de contenido, estrategias de engagement y análisis de métricas en plataformas.</p>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="85"></div></div>
+      </div>
+
+      <div class="skill-item reveal reveal-delay-3">
+        <div class="skill-header">
+          <span class="skill-name">📋 Organización</span>
+          <span class="skill-pct">88%</span>
+        </div>
+        <p class="skill-desc">Gestión de proyectos, planificación estratégica y administración de tiempos y recursos.</p>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="88"></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PROYECTOS
+════════════════════════════════════════════ -->
+<section id="proyectos" aria-label="Proyectos">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Proyectos</div>
+      <h2 class="section-title reveal">Mis <em>creaciones</em></h2>
+      <p class="section-subtitle reveal" style="margin:12px auto 0;">Cada proyecto es una nueva versión de quien estoy destinada a ser.</p>
+    </div>
+
+    <!-- Filter -->
+    <div class="projects-filter" role="group" aria-label="Filtrar proyectos">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="moda">Moda</button>
+      <button class="filter-btn" data-filter="comercio">Comercio</button>
+      <button class="filter-btn" data-filter="digital">Digital</button>
+      <button class="filter-btn" data-filter="tech">Tecnología</button>
+      <button class="filter-btn" data-filter="social">Social</button>
+    </div>
+
+    <!-- Cards -->
+    <div class="projects-grid">
+
+      <a href="ownlt.html" class="project-card reveal" data-cat="moda" aria-label="Ver proyecto OWNLt">
+        <div class="project-thumb">
+          <img src="assets/ownlt-cover.jpg" alt="OWNLt — Marca de ropa" onerror="this.src=''; this.parentElement.style.background='linear-gradient(135deg,#F8D7E6,#EDB8CE)'; this.style.display='none';" />
+          <div class="project-category">Moda</div>
+          <div class="project-overlay"><span class="project-overlay-btn">Explorar →</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">OWNLt</h3>
+          <p class="project-desc">Marca de ropa enfocada en amor propio e identidad. Diseño con propósito y autenticidad.</p>
+          <div class="project-tags">
+            <span class="project-tag">Moda</span>
+            <span class="project-tag">Branding</span>
+            <span class="project-tag">Identidad</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="catalogo-elite.html" class="project-card reveal reveal-delay-1" data-cat="comercio" aria-label="Ver proyecto Catálogo Elite">
+        <div class="project-thumb">
+          <img src="assets/catalogo-cover.jpg" alt="Catálogo Elite" onerror="this.src=''; this.parentElement.style.background='linear-gradient(135deg,#F5E6D3,#EDD5BB)'; this.style.display='none';" />
+          <div class="project-category">Comercio</div>
+          <div class="project-overlay"><span class="project-overlay-btn">Explorar →</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Catálogo Elite</h3>
+          <p class="project-desc">Venta de productos importados de alta calidad. Gestión integral de un negocio de importación.</p>
+          <div class="project-tags">
+            <span class="project-tag">Comercio</span>
+            <span class="project-tag">Importación</span>
+            <span class="project-tag">Ventas</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="turismo.html" class="project-card reveal reveal-delay-2" data-cat="comercio" aria-label="Ver proyecto Turismo">
+        <div class="project-thumb">
+          <img src="assets/turismo-cover.jpg" alt="Emprendimiento Turístico" onerror="this.src=''; this.parentElement.style.background='linear-gradient(135deg,#D4B483,#EDD5BB)'; this.style.display='none';" />
+          <div class="project-category">Turismo</div>
+          <div class="project-overlay"><span class="project-overlay-btn">Explorar →</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Emprendimiento Turístico</h3>
+          <p class="project-desc">Experiencias turísticas en Puerto Iguazú. Atención personalizada y gestión de viajeros.</p>
+          <div class="project-tags">
+            <span class="project-tag">Turismo</span>
+            <span class="project-tag">Servicio</span>
+            <span class="project-tag">Iguazú</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="redes-servidores.html" class="project-card reveal" data-cat="tech" aria-label="Ver proyecto Redes y Servidores">
+        <div class="project-thumb">
+          <img src="assets/redes-cover.jpg" alt="Laboratorio de Redes" onerror="this.src=''; this.parentElement.style.background='linear-gradient(135deg,#EDB8CE,#F8D7E6)'; this.style.display='none';" />
+          <div class="project-category">Tecnología</div>
+          <div class="project-overlay"><span class="project-overlay-btn">Explorar →</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Laboratorio de Redes</h3>
+          <p class="project-desc">Exploración práctica de redes, servidores y configuración de infraestructura digital.</p>
+          <div class="project-tags">
+            <span class="project-tag">Redes</span>
+            <span class="project-tag">Servidores</span>
+            <span class="project-tag">IT</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="inteligencia-artificial.html" class="project-card reveal reveal-delay-1" data-cat="tech" aria-label="Ver proyecto Inteligencia Artificial">
+        <div class="project-thumb">
+          <img src="assets/ia-cover.jpg" alt="Inteligencia Artificial" onerror="this.src=''; this.parentElement.style.background='linear-gradient(135deg,#F5E6D3,#F8D7E6)'; this.style.display='none';" />
+          <div class="project-category">IA</div>
+          <div class="project-overlay"><span class="project-overlay-btn">Explorar →</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Inteligencia Artificial</h3>
+          <p class="project-desc">Proyectos y experimentación con herramientas de IA para negocios y creatividad.</p>
+          <div class="project-tags">
+            <span class="project-tag">IA</span>
+            <span class="project-tag">Automatización</span>
+            <span class="project-tag">Futuro</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="contenido-digital.html" class="project-card reveal reveal-delay-2" data-cat="digital" aria-label="Ver proyecto Contenido Digital">
+        <div class="project-thumb">
+          <img src="assets/contenido-cover.jpg" alt="Creación de Contenido" onerror="this.src=''; this.parentElement.style.background='linear-gradient(135deg,#EDB8CE,#D4B483)'; this.style.display='none';" />
+          <div class="project-category">Digital</div>
+          <div class="project-overlay"><span class="project-overlay-btn">Explorar →</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Creación de Contenido</h3>
+          <p class="project-desc">Estrategia y producción de contenido digital para marcas y proyectos personales.</p>
+          <div class="project-tags">
+            <span class="project-tag">Contenido</span>
+            <span class="project-tag">Redes</span>
+            <span class="project-tag">Branding</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="concientizacion.html" class="project-card reveal" data-cat="social" aria-label="Ver proyecto Concientización Emocional">
+        <div class="project-thumb">
+          <img src="assets/concientizacion-cover.jpg" alt="Campañas de Concientización" onerror="this.src=''; this.parentElement.style.background='linear-gradient(135deg,#F8D7E6,#F5E6D3)'; this.style.display='none';" />
+          <div class="project-category">Social</div>
+          <div class="project-overlay"><span class="project-overlay-btn">Explorar →</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Concientización Emocional</h3>
+          <p class="project-desc">Campañas digitales para generar conciencia emocional y bienestar mental en redes sociales.</p>
+          <div class="project-tags">
+            <span class="project-tag">Campaña</span>
+            <span class="project-tag">Salud Mental</span>
+            <span class="project-tag">Social</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="nelson-pizzas.html" class="project-card reveal reveal-delay-1" data-cat="comercio" aria-label="Ver proyecto Nelson Pizzas">
+        <div class="project-thumb">
+          <img src="assets/nelson-cover.jpg" alt="Nelson Pizzas y Hamburguesas" onerror="this.src=''; this.parentElement.style.background='linear-gradient(135deg,#EDD5BB,#D4B483)'; this.style.display='none';" />
+          <div class="project-category">Gastronomía</div>
+          <div class="project-overlay"><span class="project-overlay-btn">Explorar →</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Nelson Pizzas y Hamburguesas</h3>
+          <p class="project-desc">Gestión de marca, contenido y marketing digital para emprendimiento gastronómico.</p>
+          <div class="project-tags">
+            <span class="project-tag">Gastronomía</span>
+            <span class="project-tag">Marketing</span>
+            <span class="project-tag">Pymes</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="ideas-futuras.html" class="project-card reveal reveal-delay-2" data-cat="digital" aria-label="Ver proyecto Ideas Futuras">
+        <div class="project-thumb">
+          <img src="assets/ideas-cover.jpg" alt="Ideas Futuras" onerror="this.src=''; this.parentElement.style.background='linear-gradient(135deg,#F8D7E6,#D4B483)'; this.style.display='none';" />
+          <div class="project-category">Futuro</div>
+          <div class="project-overlay"><span class="project-overlay-btn">Explorar →</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Ideas Futuras</h3>
+          <p class="project-desc">Un espacio para soñar en grande: proyectos, ideas y visiones que están por nacer.</p>
+          <div class="project-tags">
+            <span class="project-tag">Innovación</span>
+            <span class="project-tag">Ideas</span>
+            <span class="project-tag">Futuro</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     LABORATORIO DE IDEAS
+════════════════════════════════════════════ -->
+<section id="laboratorio" aria-label="Laboratorio de Ideas">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Laboratorio de Ideas</div>
+      <h2 class="section-title reveal">Mi <em>libreta creativa</em> digital</h2>
+    </div>
+    <div class="lab-intro">
+      <p class="reveal">Este es mi espacio de ideas en estado puro — donde la creatividad, la tecnología y el emprendimiento se encuentran sin filtros.</p>
+    </div>
+
+    <div class="lab-grid">
+
+      <div class="lab-card reveal">
+        <div class="lab-icon">💡</div>
+        <div class="lab-tag">Ideas de Negocio</div>
+        <h3 class="lab-title">Startups que quiero lanzar</h3>
+        <p class="lab-desc">Plataforma de matching entre emprendedores y mentores en Latinoamérica. Una app que conecta talento con oportunidades reales.</p>
+        <p class="lab-note">🌱 En etapa de investigación</p>
+      </div>
+
+      <div class="lab-card reveal reveal-delay-1">
+        <div class="lab-icon">🤖</div>
+        <div class="lab-tag">Innovación IA</div>
+        <h3 class="lab-title">IA para pequeños negocios</h3>
+        <p class="lab-desc">Un sistema accesible de automatización con IA para PyMEs argentinas — desde atención al cliente hasta análisis de ventas.</p>
+        <p class="lab-note">⚡ Explorando tecnologías</p>
+      </div>
+
+      <div class="lab-card reveal reveal-delay-2">
+        <div class="lab-icon">👗</div>
+        <div class="lab-tag">Moda Tech</div>
+        <h3 class="lab-title">Moda consciente + digital</h3>
+        <p class="lab-desc">Expandir OWNLt hacia una plataforma de moda sostenible con experiencias de compra personalizadas mediante IA.</p>
+        <p class="lab-note">✨ Concepto en desarrollo</p>
+      </div>
+
+      <div class="lab-card reveal">
+        <div class="lab-icon">📱</div>
+        <div class="lab-tag">Marketing</div>
+        <h3 class="lab-title">Agencia de contenido femenino</h3>
+        <p class="lab-desc">Una agencia especializada en marcas femeninas, donde la estética, la estrategia y la autenticidad son el centro de todo.</p>
+        <p class="lab-note">📝 Planificando estructura</p>
+      </div>
+
+      <div class="lab-card reveal reveal-delay-1">
+        <div class="lab-icon">🎓</div>
+        <div class="lab-tag">Educación</div>
+        <h3 class="lab-title">Cursos de emprendimiento femenino</h3>
+        <p class="lab-desc">Programa de formación para mujeres emprendedoras en el Norte argentino, combinando habilidades digitales con negocios.</p>
+        <p class="lab-note">🌟 Investigando demanda</p>
+      </div>
+
+      <div class="lab-card reveal reveal-delay-2">
+        <div class="lab-icon">🌍</div>
+        <div class="lab-tag">Impacto</div>
+        <h3 class="lab-title">Turismo digital inteligente</h3>
+        <p class="lab-desc">Plataforma de experiencias turísticas en Misiones con guías locales y tecnología de realidad aumentada.</p>
+        <p class="lab-note">🔭 Explorando el concepto</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     OBJETIVOS
+════════════════════════════════════════════ -->
+<section id="objetivos" aria-label="Objetivos">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Objetivos</div>
+      <h2 class="section-title reveal">Próxima <em>Versión de Mí</em></h2>
+      <p class="section-subtitle reveal" style="margin:12px auto 0;">Cada meta es una promesa que me hago a mí misma.</p>
+    </div>
+
+    <div class="objetivos-grid">
+
+      <div class="objetivo-card reveal">
+        <div class="objetivo-num">01</div>
+        <div class="objetivo-icon">🤖</div>
+        <h3 class="objetivo-title">Especializarme en IA</h3>
+        <p class="objetivo-desc">Convertirme en referente de inteligencia artificial aplicada a negocios y creatividad en Argentina.</p>
+      </div>
+
+      <div class="objetivo-card reveal reveal-delay-1">
+        <div class="objetivo-num">02</div>
+        <div class="objetivo-icon">💻</div>
+        <h3 class="objetivo-title">Proyectos Tecnológicos</h3>
+        <p class="objetivo-desc">Lanzar al menos dos proyectos tecnológicos que resuelvan problemas reales en mi comunidad.</p>
+      </div>
+
+      <div class="objetivo-card reveal reveal-delay-2">
+        <div class="objetivo-num">03</div>
+        <div class="objetivo-icon">🚀</div>
+        <h3 class="objetivo-title">Negocios Digitales</h3>
+        <p class="objetivo-desc">Desarrollar un portafolio de negocios digitales escalables que operen con autonomía e impacto.</p>
+      </div>
+
+      <div class="objetivo-card reveal reveal-delay-3">
+        <div class="objetivo-num">04</div>
+        <div class="objetivo-icon">👑</div>
+        <h3 class="objetivo-title">Expandir Mi Marca</h3>
+        <p class="objetivo-desc">Posicionar mi marca personal a nivel regional como una voz de referencia en emprendimiento e IA.</p>
+      </div>
+
+      <div class="objetivo-card reveal reveal-delay-4">
+        <div class="objetivo-num">05</div>
+        <div class="objetivo-icon">📚</div>
+        <h3 class="objetivo-title">Continuar Aprendiendo</h3>
+        <p class="objetivo-desc">Nunca detener mi evolución. Cada año, nuevas habilidades, nuevas certezas y nuevas versiones de mí.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CONTACTO
+════════════════════════════════════════════ -->
+<section id="contacto" aria-label="Contacto">
+  <div class="container">
+    <div class="contact-wrap">
+
+      <!-- Left info -->
+      <div class="contact-info">
+        <div class="section-tag reveal">Contacto</div>
+        <h2 class="section-title reveal">Conectemos y <em>creemos juntos</em></h2>
+        <blockquote class="contact-quote reveal">
+          "Cada conversación es el inicio de algo extraordinario."
+        </blockquote>
+
+        <div class="contact-details reveal">
+          <div class="contact-item">
+            <div class="contact-item-icon">📧</div>
+            <div class="contact-item-text">
+              <a href="mailto:agustinagimenaquinones@gmail.com">
+                agustinagimenaquinones@gmail.com
+              </a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">💼</div>
+            <div class="contact-item-text">
+              <a href="https://www.linkedin.com/in/agustina-gimena-qui%C3%B1ones-bb82162b6" target="_blank" rel="noopener noreferrer">
+                LinkedIn — Agustina Gimena Quiñones
+              </a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">Puerto Iguazú, Misiones, Argentina</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right form -->
+      <div class="reveal">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contactNombre">Nombre</label>
+            <input type="text" id="contactNombre" name="nombre" placeholder="Tu nombre completo" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" name="email" placeholder="tu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contactMensaje">Mensaje</label>
+            <textarea id="contactMensaje" name="mensaje" placeholder="Cuéntame sobre tu proyecto o idea..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">✦ Conectemos</button>
+          <div id="formSuccess" class="form-success">
+            ✨ ¡Mensaje enviado! Me pondré en contacto pronto. Gracias por escribirme.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+
+      <!-- Brand -->
+      <div>
+        <div class="footer-brand-name">Agustina Gimena Quiñones</div>
+        <div class="footer-location">📍 Puerto Iguazú, Misiones, Argentina</div>
+        <div class="footer-quote">"Every version of me built the next."</div>
+        <br>
+        <div class="footer-quote" style="font-size:0.8rem; color:rgba(255,255,255,0.45);">
+          "Cada proyecto es una nueva versión de quien estoy destinada a ser."
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <div class="footer-col-title">Explorar</div>
+        <nav class="footer-links" aria-label="Footer navegación">
+          <a href="#historia">Mi Historia</a>
+          <a href="#evolucion">Mi Evolución</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#laboratorio">Laboratorio</a>
+          <a href="#objetivos">Objetivos</a>
+        </nav>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <div class="footer-col-title">Conectar</div>
+        <div class="footer-links">
+          <a href="mailto:agustinagimenaquinones@gmail.com">📧 Email</a>
+          <a href="https://www.linkedin.com/in/agustina-gimena-qui%C3%B1ones-bb82162b6" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
+          <a href="#contacto">✦ Trabajemos Juntos</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Agustina Gimena Quiñones. Todos los derechos reservados.</p>
+      <p class="footer-tagline">Becoming Agustina ✦</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
